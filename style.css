@@ -1,0 +1,10 @@
+nav{
+    display: flex;
+    justify-content: flex-start;
+}
+p{
+    margin: 25px;
+}
+.name{
+    margin: auto;
+}
